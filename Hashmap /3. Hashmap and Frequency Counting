@@ -1,0 +1,11 @@
+## Hashmap / Frequency Counting
+
+| Order | LC # | Problem | Difficulty | Pattern |
+|---:|---:|---|---|---|
+| 1 | [242](https://leetcode.com/problems/valid-anagram/) | Valid Anagram | Easy | Frequency count and compare |
+| 2 | [1](https://leetcode.com/problems/two-sum/) | Two Sum | Easy | Complement lookup |
+| 3 | [205](https://leetcode.com/problems/isomorphic-strings/) | Isomorphic Strings | Easy | Two-way mapping consistency |
+| 4 | [49](https://leetcode.com/problems/group-anagrams/) | Group Anagrams | Medium | Canonical key grouping |
+| 5 | [347](https://leetcode.com/problems/top-k-frequent-elements/) | Top K Frequent Elements | Medium | Frequency map + bucket sort or heap |
+| 6 | [128](https://leetcode.com/problems/longest-consecutive-sequence/) | Longest Consecutive Sequence | Medium | Hash set + sequence-start check |
+| 7 | [560](https://leetcode.com/problems/subarray-sum-equals-k/) | Subarray Sum Equals K | Medium | Prefix sum + frequency map |
