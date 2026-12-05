@@ -1,0 +1,15 @@
+# DSA Study Plan ( focused on Data Engineering roles)
+
+| # | Topic | Where It's Used | Status |
+|---|---|---|---|
+| 1 | Sliding Window | Streaming & rolling metrics | |
+| 2 | Two Pointers | Log processing, dedup in sorted data | |
+| 3 | Hashmap / Frequency Counting | Group by | |
+| 4 | Prefix Sum | | |
+| 5 | Binary Search | Timestamp-based lookup | |
+| 6 | Sorting & Searching (incl. External Sorting) | Map & reduce | |
+| 7 | Fast & Slow Pointers | | |
+| 8 | Merge Intervals | Time range operations | |
+| 9 | Top-k Elements (incl. Heap & Priority Queue) | Top-k, priority scheduling | |
+| 10 | Basic Graph (BFS, DFS) | DAG & job scheduling | |
+| 11 | Topological Sort | DAG & job scheduling | |
